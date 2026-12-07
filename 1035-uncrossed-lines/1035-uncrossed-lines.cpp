@@ -39,6 +39,21 @@ public:
         vector<vector<int>> dp(n, vector<int>(m, -1));
 
         //  return solve(0,0,n,m,nums1,nums2,dp);
-        return solvetab(nums1, nums2);
+         vector<int> next(m + 1, 0), curr(m + 1, 0);
+
+        for (int i = n - 1; i >= 0; i--) {
+            for (int j = m - 1; j >= 0; j--) {
+                if (nums1[i] == nums2[j]) {
+                    curr[j] = 1 + next[j + 1];
+                }
+                else {
+                    curr[j] = max(next[j], curr[j + 1]);
+                }
+            }
+
+            next = curr;
+        }
+
+        return next[0];
     }
 };
