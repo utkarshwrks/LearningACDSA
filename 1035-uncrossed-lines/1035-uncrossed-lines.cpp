@@ -36,24 +36,45 @@ public:
         int n = nums1.size();
         int m = nums2.size();
 
-        vector<vector<int>> dp(n, vector<int>(m, -1));
+        // vector<vector<int>> dp(n, vector<int>(m, -1));
 
         //  return solve(0,0,n,m,nums1,nums2,dp);
-         vector<int> next(m + 1, 0), curr(m + 1, 0);
+        //  vector<int> next(m + 1, 0), curr(m + 1, 0);
+
+        // for (int i = n - 1; i >= 0; i--) {
+        //     for (int j = m - 1; j >= 0; j--) {
+        //         if (nums1[i] == nums2[j]) {
+        //             curr[j] = 1 + next[j + 1];
+        //         }
+        //         else {
+        //             curr[j] = max(next[j], curr[j + 1]);
+        //         }
+        //     }
+
+        //     next = curr;
+        // }
+
+        // return next[0];
+
+        vector<int> dp(m + 1, 0);
 
         for (int i = n - 1; i >= 0; i--) {
+            int prev = 0;
+
             for (int j = m - 1; j >= 0; j--) {
+                int temp = dp[j];
+
                 if (nums1[i] == nums2[j]) {
-                    curr[j] = 1 + next[j + 1];
+                    dp[j] = 1 + prev;
                 }
                 else {
-                    curr[j] = max(next[j], curr[j + 1]);
+                    dp[j] = max(dp[j], dp[j + 1]);
                 }
-            }
 
-            next = curr;
+                prev = temp;
+            }
         }
 
-        return next[0];
+        return dp[0];
     }
 };
