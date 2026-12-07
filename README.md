@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/utkarshwrks/LearningACDSA/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/utkarshwrks/LearningACDSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/utkarshwrks/LearningACDSA/tree/master/0064-minimum-path-sum) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/utkarshwrks/LearningACDSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -268,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/utkarshwrks/LearningACDSA/tree/master/0056-merge-intervals) |
 | [0274-h-index](https://github.com/utkarshwrks/LearningACDSA/tree/master/0274-h-index) |
 | [0347-top-k-frequent-elements](https://github.com/utkarshwrks/LearningACDSA/tree/master/0347-top-k-frequent-elements) |
 | [0594-longest-harmonious-subsequence](https://github.com/utkarshwrks/LearningACDSA/tree/master/0594-longest-harmonious-subsequence) |
@@ -870,4 +872,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1035-uncrossed-lines](https://github.com/utkarshwrks/LearningACDSA/tree/master/1035-uncrossed-lines) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/utkarshwrks/LearningACDSA/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
