@@ -1,16 +1,24 @@
+
 class Solution {
 public:
     vector<vector<int>> merge(vector<vector<int>>& intervals) {
-        sort(intervals.begin(), intervals.end());
+        priority_queue<vector<int>, vector<vector<int>>, greater<vector<int>>> pq;
+
+        for (auto &it : intervals) {
+            pq.push(it);
+        }
 
         vector<vector<int>> ans;
 
-        for (auto &it : intervals) {
-            if (ans.empty() || it[0] > ans.back()[1]) {
-                ans.push_back(it);
+        while (!pq.empty()) {
+            auto curr = pq.top();
+            pq.pop();
+
+            if (ans.empty() || curr[0] > ans.back()[1]) {
+                ans.push_back(curr);
             }
             else {
-                ans.back()[1] = max(ans.back()[1], it[1]);
+                ans.back()[1] = max(ans.back()[1], curr[1]);
             }
         }
 
