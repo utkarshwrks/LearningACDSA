@@ -2,26 +2,23 @@
 class Solution {
 public:
     string countAndSay(int n) {
-        string s = "1";
+        if (n == 1) return "1";
 
-        for (int i = 1; i < n; i++) {
-            string temp = "";
+        string s = countAndSay(n - 1);
+        string ans = "";
 
-            for (int j = 0; j < s.size();) {
-                int cnt = 0;
-                char ch = s[j];
+        for (int i = 0; i < s.size();) {
+            int cnt = 0;
+            char ch = s[i];
 
-                while (j < s.size() && s[j] == ch) {
-                    cnt++;
-                    j++;
-                }
-
-                temp += to_string(cnt) + ch;
+            while (i < s.size() && s[i] == ch) {
+                cnt++;
+                i++;
             }
 
-            s = temp;
+            ans += to_string(cnt) + ch;
         }
 
-        return s;
+        return ans;
     }
 };
