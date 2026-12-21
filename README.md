@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/utkarshwrks/LearningACDSA/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/utkarshwrks/LearningACDSA/tree/master/0120-triangle) |
 | [0135-candy](https://github.com/utkarshwrks/LearningACDSA/tree/master/0135-candy) |
+| [0139-word-break](https://github.com/utkarshwrks/LearningACDSA/tree/master/0139-word-break) |
 | [0189-rotate-array](https://github.com/utkarshwrks/LearningACDSA/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/utkarshwrks/LearningACDSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0274-h-index](https://github.com/utkarshwrks/LearningACDSA/tree/master/0274-h-index) |
@@ -318,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0038-count-and-say](https://github.com/utkarshwrks/LearningACDSA/tree/master/0038-count-and-say) |
 | [0071-simplify-path](https://github.com/utkarshwrks/LearningACDSA/tree/master/0071-simplify-path) |
 | [0091-decode-ways](https://github.com/utkarshwrks/LearningACDSA/tree/master/0091-decode-ways) |
+| [0139-word-break](https://github.com/utkarshwrks/LearningACDSA/tree/master/0139-word-break) |
 | [0290-word-pattern](https://github.com/utkarshwrks/LearningACDSA/tree/master/0290-word-pattern) |
 | [0449-serialize-and-deserialize-bst](https://github.com/utkarshwrks/LearningACDSA/tree/master/0449-serialize-and-deserialize-bst) |
 | [0583-delete-operation-for-two-strings](https://github.com/utkarshwrks/LearningACDSA/tree/master/0583-delete-operation-for-two-strings) |
@@ -381,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/utkarshwrks/LearningACDSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/utkarshwrks/LearningACDSA/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0133-clone-graph](https://github.com/utkarshwrks/LearningACDSA/tree/master/0133-clone-graph) |
+| [0139-word-break](https://github.com/utkarshwrks/LearningACDSA/tree/master/0139-word-break) |
 | [0290-word-pattern](https://github.com/utkarshwrks/LearningACDSA/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/utkarshwrks/LearningACDSA/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/utkarshwrks/LearningACDSA/tree/master/0380-insert-delete-getrandom-o1) |
@@ -491,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/utkarshwrks/LearningACDSA/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/utkarshwrks/LearningACDSA/tree/master/0120-triangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/utkarshwrks/LearningACDSA/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0139-word-break](https://github.com/utkarshwrks/LearningACDSA/tree/master/0139-word-break) |
 | [0338-counting-bits](https://github.com/utkarshwrks/LearningACDSA/tree/master/0338-counting-bits) |
 | [0416-partition-equal-subset-sum](https://github.com/utkarshwrks/LearningACDSA/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/utkarshwrks/LearningACDSA/tree/master/0435-non-overlapping-intervals) |
@@ -874,6 +878,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Trie
 |  |
 | ------- |
+| [0139-word-break](https://github.com/utkarshwrks/LearningACDSA/tree/master/0139-word-break) |
 | [0692-top-k-frequent-words](https://github.com/utkarshwrks/LearningACDSA/tree/master/0692-top-k-frequent-words) |
 ## Ordered Set
 |  |
@@ -912,4 +917,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/utkarshwrks/LearningACDSA/tree/master/2301-match-substring-after-replacement) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/utkarshwrks/LearningACDSA/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/utkarshwrks/LearningACDSA/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
