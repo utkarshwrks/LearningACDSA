@@ -1,34 +1,23 @@
 
 class Solution {
 public:
-    vector<long long> dp;
-    vector<int> last;
-
-    long long solve(int i) {
-        if (i < 0) return 0;
-
-        if (dp[i] != -1) return dp[i];
-
-        return dp[i] = solve(i - 1) + (i - last[i]);
-    }
-
     long long appealSum(string s) {
         int n = s.size();
 
-        dp.assign(n, -1);
-        last.resize(n);
+        vector<long long> dp(n);
+        vector<int> last(26, -1);
 
-        vector<int> pos(26, -1);
+        dp[0] = 1;
+        last[s[0] - 'a'] = 0;
 
-        for (int i = 0; i < n; i++) {
-            last[i] = pos[s[i] - 'a'];
-            pos[s[i] - 'a'] = i;
-        }
+        long long ans = dp[0];
 
-        long long ans = 0;
+        for (int i = 1; i < n; i++) {
+            dp[i] = dp[i - 1] + (i - last[s[i] - 'a']);
 
-        for (int i = 0; i < n; i++) {
-            ans += solve(i);
+            last[s[i] - 'a'] = i;
+
+            ans += dp[i];
         }
 
         return ans;
