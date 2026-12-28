@@ -801,6 +801,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/utkarshwrks/LearningACDSA/tree/master/0022-generate-parentheses) |
+| [0052-n-queens-ii](https://github.com/utkarshwrks/LearningACDSA/tree/master/0052-n-queens-ii) |
 | [0494-target-sum](https://github.com/utkarshwrks/LearningACDSA/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
@@ -950,4 +951,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/utkarshwrks/LearningACDSA/tree/master/0139-word-break) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/utkarshwrks/LearningACDSA/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
