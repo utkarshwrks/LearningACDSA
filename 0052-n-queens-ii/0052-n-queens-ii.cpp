@@ -1,25 +1,24 @@
 class Solution {
 public:
-    bool isSafe(vector<string>& board, int row, int col, int n) {
-        for (int j = 0; j < n; j++) {
-            if (board[row][j] == 'Q') {
-                return false;
-            }
-        }
+    int count = 0;
 
-        for (int i = 0; i < n; i++) {
+    bool isSafe(vector<string>& board, int row, int col, int n) {
+
+        for (int i = 0; i < row; i++) {
             if (board[i][col] == 'Q') {
                 return false;
             }
         }
 
-        for (int i = row, j = col; i >= 0 && j >= 0; i--, j--) {
+        for (int i = row - 1, j = col - 1;
+             i >= 0 && j >= 0; i--, j--) {
             if (board[i][j] == 'Q') {
                 return false;
             }
         }
 
-        for (int i = row, j = col; i >= 0 && j < n; i--, j++) {
+        for (int i = row - 1, j = col + 1;
+             i >= 0 && j < n; i--, j++) {
             if (board[i][j] == 'Q') {
                 return false;
             }
@@ -27,25 +26,34 @@ public:
 
         return true;
     }
-    void nQueen(vector<string>& board, int row, int n,
-                vector<vector<string>>& ans) {
+
+    void backtrack(vector<string>& board, int row, int n) {
+
         if (row == n) {
-            ans.push_back(board);
+            count++;
             return;
         }
 
-        for (int j = 0; j < n; j++) {
-            if (isSafe(board, row, j, n)) {
-                board[row][j] = 'Q';
-                nQueen(board, row + 1, n, ans);
-                board[row][j] = '.';
+        for (int col = 0; col < n; col++) {
+
+            if (isSafe(board, row, col, n)) {
+
+                board[row][col] = 'Q';
+
+                backtrack(board, row + 1, n);
+
+                board[row][col] = '.';
             }
         }
     }
+
     int totalNQueens(int n) {
+        count = 0;
+
         vector<string> board(n, string(n, '.'));
-        vector<vector<string>> ans;
-        nQueen(board, 0, n, ans);
-        return ans.size();
+
+        backtrack(board, 0, n);
+
+        return count;
     }
 };
