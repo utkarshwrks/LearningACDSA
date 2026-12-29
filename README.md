@@ -236,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0060-permutation-sequence](https://github.com/utkarshwrks/LearningACDSA/tree/master/0060-permutation-sequence) |
 | [0189-rotate-array](https://github.com/utkarshwrks/LearningACDSA/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/utkarshwrks/LearningACDSA/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/utkarshwrks/LearningACDSA/tree/master/0367-valid-perfect-square) |
@@ -769,6 +770,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/utkarshwrks/LearningACDSA/tree/master/0010-regular-expression-matching) |
+| [0060-permutation-sequence](https://github.com/utkarshwrks/LearningACDSA/tree/master/0060-permutation-sequence) |
 | [3483-unique-3-digit-even-numbers](https://github.com/utkarshwrks/LearningACDSA/tree/master/3483-unique-3-digit-even-numbers) |
 ## Linked List
 |  |
