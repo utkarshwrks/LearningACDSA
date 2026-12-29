@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/utkarshwrks/LearningACDSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/utkarshwrks/LearningACDSA/tree/master/3483-unique-3-digit-even-numbers) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/utkarshwrks/LearningACDSA/tree/master/3513-number-of-unique-xor-triplets-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/utkarshwrks/LearningACDSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/utkarshwrks/LearningACDSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/utkarshwrks/LearningACDSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/utkarshwrks/LearningACDSA/tree/master/3665-twisted-mirror-path-count) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/utkarshwrks/LearningACDSA/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/utkarshwrks/LearningACDSA/tree/master/2685-count-the-number-of-complete-components) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/utkarshwrks/LearningACDSA/tree/master/3286-find-a-safe-walk-through-a-grid) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/utkarshwrks/LearningACDSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -545,6 +547,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2585-number-of-ways-to-earn-points](https://github.com/utkarshwrks/LearningACDSA/tree/master/2585-number-of-ways-to-earn-points) |
 | [2684-maximum-number-of-moves-in-a-grid](https://github.com/utkarshwrks/LearningACDSA/tree/master/2684-maximum-number-of-moves-in-a-grid) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/utkarshwrks/LearningACDSA/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/utkarshwrks/LearningACDSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3665-twisted-mirror-path-count](https://github.com/utkarshwrks/LearningACDSA/tree/master/3665-twisted-mirror-path-count) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/utkarshwrks/LearningACDSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/utkarshwrks/LearningACDSA/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -651,6 +654,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0338-counting-bits](https://github.com/utkarshwrks/LearningACDSA/tree/master/0338-counting-bits) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/utkarshwrks/LearningACDSA/tree/master/3513-number-of-unique-xor-triplets-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/utkarshwrks/LearningACDSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/utkarshwrks/LearningACDSA/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Counting Sort
 |  |
@@ -819,6 +823,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0310-minimum-height-trees](https://github.com/utkarshwrks/LearningACDSA/tree/master/0310-minimum-height-trees) |
 | [1462-course-schedule-iv](https://github.com/utkarshwrks/LearningACDSA/tree/master/1462-course-schedule-iv) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/utkarshwrks/LearningACDSA/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/utkarshwrks/LearningACDSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -960,4 +965,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0052-n-queens-ii](https://github.com/utkarshwrks/LearningACDSA/tree/master/0052-n-queens-ii) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/utkarshwrks/LearningACDSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
